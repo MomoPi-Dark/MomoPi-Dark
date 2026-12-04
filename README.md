@@ -17,13 +17,13 @@
   <img src="https://komarev.com/ghpvc/?username=MomoPi-Dark&label=views&color=2563eb&style=flat-square" alt="Profile views">
 </p>
 
-</div>
-
-<div align="center">
-
-<p>
-  <img src="./assets/about.svg" width="100%" alt="About Gamflaz (Momo): Learning Next.js, Go, and Software Development; Working on Discord Bots and Web Projects; Ask me about Web Development, APIs, and Bots; Contact DM Gamflaz on Instagram; Fun fact: I love automating repetitive tasks; Motto: Keep Coding, Keep Improving.">
-</p>
+<!-- Kartu About (SVG di folder assets/, otomatis ikut tema terang/gelap) -->
+<a href="https://github.com/MomoPi-Dark">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <img src="./assets/about-light.svg" alt="About: Learning Next.js, Go, and Software Development · Working on Discord Bots and Web Projects · Ask me about Web Development, APIs, and Bots · Contact: DM Gamflaz on Instagram · Fun fact: I love automating repetitive tasks · Motto: Keep Coding, Keep Improving." width="100%">
+  </picture>
+</a>
 
 <br>
 
