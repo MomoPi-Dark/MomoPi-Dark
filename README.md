@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:2563eb%2C100:0d1117&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=44&fontColor=f8fafc&fontAlignY=35&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=15&descAlignY=56&descColor=dbeafe&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eff6ff%2C50:bfdbfe%2C100:eff6ff&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=44&fontColor=0f172a&fontAlignY=35&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=15&descAlignY=56&descColor=1d4ed8&animation=fadeIn" alt="Gamflaz (Momo), Surakarta, Indonesia" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:2563eb%2C100:0d1117&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=48&fontColor=f8fafc&fontAlignY=36&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=17&descAlignY=60&descColor=dbeafe&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eff6ff%2C50:bfdbfe%2C100:eff6ff&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=48&fontColor=0f172a&fontAlignY=36&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=17&descAlignY=60&descColor=1d4ed8&animation=fadeIn" alt="Gamflaz (Momo), Surakarta, Indonesia" width="100%">
 </picture>
 
 <picture>
