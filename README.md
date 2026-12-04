@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=44&fontColor=f8fafc&fontAlignY=35&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=15&descAlignY=56&descColor=93c5fd&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eff6ff,100:dbeafe&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=44&fontColor=0f172a&fontAlignY=35&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=15&descAlignY=56&descColor=1d4ed8&animation=fadeIn" alt="Gamflaz (Momo), Surakarta, Indonesia" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C100:1e3a8a&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=44&fontColor=f8fafc&fontAlignY=35&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=15&descAlignY=56&descColor=93c5fd&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eff6ff%2C100:dbeafe&height=210&section=header&text=Gamflaz%20(Momo)&fontSize=44&fontColor=0f172a&fontAlignY=35&desc=Surakarta%2C%20Indonesia%20%C2%B7%20%40MomoPi-Dark%20%C2%B7%20Since%202020&descSize=15&descAlignY=56&descColor=1d4ed8&animation=fadeIn" alt="Gamflaz (Momo), Surakarta, Indonesia" width="100%">
 </picture>
 
 <picture>
@@ -54,23 +54,26 @@
 
 <h3>Stack</h3>
 
-<sub>Languages</sub><br>
+<p><sub>Languages</sub></p>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,go,py,dart,java,cpp&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=ts,js,go,py,dart,java,cpp&theme=light" alt="Languages: TypeScript, JavaScript, Go, Python, Dart, Java, C++">
-</picture><br>
-<br>
-<sub>Frontend &amp; Mobile</sub><br>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Cdart%2Cjava%2Ccpp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Cpy%2Cdart%2Cjava%2Ccpp&theme=light" alt="Languages: TypeScript, JavaScript, Go, Python, Dart, Java, C++">
+</picture>
+
+<p><sub>Frontend &amp; Mobile</sub></p>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter,nodejs&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter,nodejs&theme=light" alt="Frontend and Mobile: Next.js, React, Tailwind CSS, Flutter, Node.js">
-</picture><br>
-<br>
-<sub>Infra &amp; Tools</sub><br>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cflutter%2Cnodejs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cflutter%2Cnodejs&theme=light" alt="Frontend and Mobile: Next.js, React, Tailwind CSS, Flutter, Node.js">
+</picture>
+
+<p><sub>Infra &amp; Tools</sub></p>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,git,github,vscode,idea,androidstudio&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode,idea,androidstudio&theme=light" alt="Infra and Tools: Docker, Linux, Git, GitHub, VS Code, IntelliJ IDEA, Android Studio">
-</picture><br>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub%2Cvscode%2Cidea%2Candroidstudio&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=docker%2Clinux%2Cgit%2Cgithub%2Cvscode%2Cidea%2Candroidstudio&theme=light" alt="Infra and Tools: Docker, Linux, Git, GitHub, VS Code, IntelliJ IDEA, Android Studio">
+</picture>
 
 <br>
 <br>
@@ -103,10 +106,10 @@
 </table>
 
 <p>
-  <a href="https://github-profile-trophy.screw-hand.vercel.app/?username=momopi-dark&theme=tokyonight&no-bg=true&no-frame=true&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C">
+  <a href="https://github-profile-trophy.screw-hand.vercel.app/?username=momopi-dark&theme=tokyonight&no-bg=true&no-frame=true&column=9&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.screw-hand.vercel.app/?username=momopi-dark&theme=tokyonight&no-bg=true&no-frame=true&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
-      <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=momopi-dark&theme=flat&no-bg=true&no-frame=true&column=9&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="GitHub earned trophies">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.screw-hand.vercel.app/?username=momopi-dark&theme=tokyonight&no-bg=true&no-frame=true&column=9&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC" />
+      <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=momopi-dark&theme=flat&no-bg=true&no-frame=true&column=9&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC" alt="GitHub earned trophies">
     </picture>
   </a>
 </p>
@@ -138,8 +141,8 @@
 <sub>"Keep Coding, Keep Improving." · MomoPi-Dark · Surakarta, Indonesia</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0d1117&height=110&section=footer" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,100:eff6ff&height=110&section=footer" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a%2C100:0d1117&height=110&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe%2C100:eff6ff&height=110&section=footer" alt="" width="100%">
 </picture>
 
 </div>
