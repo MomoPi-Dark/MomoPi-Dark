@@ -19,20 +19,11 @@
 
 </div>
 
-### About
-
-<div align="left">
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/book.svg?color=%2370a5fd&width=18&height=18" /><img src="https://api.iconify.design/tabler/book.svg?color=%231d4ed8&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;&nbsp;<strong>Learning:</strong> Next.js, Go, and Software Development<br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/code.svg?color=%2370a5fd&width=18&height=18" /><img src="https://api.iconify.design/tabler/code.svg?color=%231d4ed8&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;&nbsp;<strong>Working on:</strong> Discord Bots and Web Projects<br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/message-circle.svg?color=%2370a5fd&width=18&height=18" /><img src="https://api.iconify.design/tabler/message-circle.svg?color=%231d4ed8&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;&nbsp;<strong>Ask me about:</strong> Web Development, APIs, and Bots<br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/brand-instagram.svg?color=%2370a5fd&width=18&height=18" /><img src="https://api.iconify.design/tabler/brand-instagram.svg?color=%231d4ed8&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;&nbsp;<strong>Contact:</strong> DM <a href="https://www.instagram.com/ibaalkocak_/">Gamflaz</a> on Instagram<br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/terminal-2.svg?color=%2370a5fd&width=18&height=18" /><img src="https://api.iconify.design/tabler/terminal-2.svg?color=%231d4ed8&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;&nbsp;<strong>Fun fact:</strong> I love automating repetitive tasks<br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/tabler/compass.svg?color=%2370a5fd&width=18&height=18" /><img src="https://api.iconify.design/tabler/compass.svg?color=%231d4ed8&width=18&height=18" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;&nbsp;<strong>Motto:</strong> <em>"Keep Coding, Keep Improving."</em>
-</p>
-</div>
-
 <div align="center">
+
+<p>
+  <img src="./assets/about.svg" width="100%" alt="About Gamflaz (Momo): Learning Next.js, Go, and Software Development; Working on Discord Bots and Web Projects; Ask me about Web Development, APIs, and Bots; Contact DM Gamflaz on Instagram; Fun fact: I love automating repetitive tasks; Motto: Keep Coding, Keep Improving.">
+</p>
 
 <br>
 
