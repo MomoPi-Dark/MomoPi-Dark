@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285" role="img" aria-label="About" xmlns:c2pa="http://c2pa.org/manifest">
   <style>text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
-  <rect x="1" y="1" width="898" height="283" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="283" rx="14" fill="#1a1b27" stroke="#1a1b27" stroke-width="1.5"/>
   <text x="26" y="44" font-size="17" font-weight="600" fill="#f0f6fc">About</text>
   <text x="874" y="43" font-size="12.5" fill="#94a3b8" text-anchor="end">github.com/MomoPi-Dark</text>
-  <line x1="26" y1="64" x2="874" y2="64" stroke="#21262d"/>
+  <line x1="26" y1="64" x2="874" y2="64" stroke="#282a3e"/>
   <g transform="translate(26 84) scale(0.75)" fill="none" stroke="#70a5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6l0 13"/><path d="M12 6l0 13"/><path d="M21 6l0 13"/></g>
   <text x="58" y="98" font-size="14" fill="#c9d1d9">Learning: Next.js, Go, and Software Development</text>
   <g transform="translate(26 116) scale(0.75)" fill="none" stroke="#70a5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8l-4 4l4 4"/><path d="M17 8l4 4l-4 4"/><path d="M14 4l-4 16"/></g>
